@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "keyshuffle",
+  "version": "1.0.0",
+  "name": "Key Shuffle",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.KeyShuffle"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.8", "fabric-api": "*", "java": ">=21" }
+}
